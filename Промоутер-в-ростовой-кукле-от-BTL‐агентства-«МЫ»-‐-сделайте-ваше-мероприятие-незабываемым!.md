@@ -43,8 +43,16 @@
 
 ·        создание ажиотажа.
 
+![4nc9dy_PHOTO-2022-09-27-13-32-04](https://github.com/user-attachments/assets/494eaafd-02e4-4ce8-a211-fdabb1b6f1ca)
 
 
  
 
 Обратившись в BTL-агентство «МЫ», вы можете быть уверены, что ваше мероприятие пройдёт успешно и оставит яркие впечатления у всех участников. [Здесь ](https://btl-me.ru/uslugi/promoutery/promouter-v-rostovoj-kukle)мы готовы взять на себя все организационные вопросы и обеспечить вам качественный сервис. Свяжитесь с нами сегодня, и мы поможем вам сделать ваше событие незабываемым!
+Информация взята с источников СМИ:
+[123ru.net](https://smi24.net/moscow/384963265/)
+[News-life.pro](https://news-life.pro/moscow/384963265/)
+[Ru24.pro](https://iceprice.info/384963265/)
+[Russia24.pro](https://russia24.pro/moscow/384963265/)
+[Moscow.media](https://moscow.media/moscow/384963265/)
+[Ria.city](https://ria.city/moscow/384963265/)
